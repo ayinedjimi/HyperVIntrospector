@@ -40,6 +40,12 @@ HyperVIntrospector est un outil d'analyse et d'audit des machines virtuelles Hyp
 - **Compilateur** : Visual Studio 2019/2022 avec SDK Windows 10+
 
 
+# 🚀 Vérifier installation Hyper-V
+
+# 🚀 Vérifier appartenance au groupe
+
+# 🚀 Ajouter l'utilisateur actuel (nécessite admin)
+
 ## Compilation
 
 1. Ouvrez **Developer Command Prompt for VS**
@@ -57,12 +63,6 @@ Le script compile avec :
 - `/D _WIN32_DCOM` : Support COM/WMI
 - Libs : `wbemuuid.lib`, `virtdisk.lib`, `ole32.lib`, `oleaut32.lib`, `comctl32.lib`
 
-
-# 🚀 Vérifier installation Hyper-V
-
-# 🚀 Vérifier appartenance au groupe
-
-# 🚀 Ajouter l'utilisateur actuel (nécessite admin)
 
 ## 🚀 Utilisation
 
@@ -115,19 +115,6 @@ L'interface affiche une ListView avec les colonnes suivantes :
 | `[Non chiffré]` | Disque VHD non chiffré | Activer BitLocker dans la VM ou Shielded VM |
 
 
-## États des VMs
-
-| Code | État | Description |
-|------|------|-------------|
-| 2 | En cours | VM en cours d'exécution |
-| 3 | Arrêtée | VM éteinte |
-| 4 | Sauvegardée | État sauvegardé sur disque |
-| 6 | Sauvegarde | En cours de sauvegarde |
-| 9 | Pause | VM en pause |
-| 10 | Démarrage | VM en cours de démarrage |
-| 32768 | Suspendue | VM suspendue |
-
-
 # 🚀 Activer Hyper-V
 
 # 🚀 Redémarrer
@@ -143,6 +130,19 @@ L'interface affiche une ListView avec les colonnes suivantes :
 # 🚀 Créer plusieurs snapshots
 
 # 🚀 Vérifier
+
+## États des VMs
+
+| Code | État | Description |
+|------|------|-------------|
+| 2 | En cours | VM en cours d'exécution |
+| 3 | Arrêtée | VM éteinte |
+| 4 | Sauvegardée | État sauvegardé sur disque |
+| 6 | Sauvegarde | En cours de sauvegarde |
+| 9 | Pause | VM en pause |
+| 10 | Démarrage | VM en cours de démarrage |
+| 32768 | Suspendue | VM suspendue |
+
 
 ## Environnement LAB-CONTROLLED
 
@@ -204,19 +204,6 @@ Format :
 ```
 
 
-## Limitations techniques
-
-1. **WMI Namespace** : Utilise `root\virtualization\v2` (Hyper-V Server 2012+). Les versions antérieures utilisaient `root\virtualization`.
-
-2. **Chiffrement VHD** : La détection de BitLocker sur VHD nécessite le montage du disque. Cette version effectue une vérification de base via VirtDisk API.
-
-3. **Shielded VMs** : Les VMs blindées (Shielded) ont des restrictions d'accès. Certaines propriétés peuvent être inaccessibles.
-
-4. **Performance** : L'énumération peut être lente sur des hôtes avec de nombreuses VMs (> 50) et beaucoup de snapshots.
-
-5. **Snapshots complexes** : L'outil compte les snapshots mais ne trace pas les chaînes parent-enfant complexes.
-
-
 # 🚀 Vérifier installation
 
 # 🚀 Installer Hyper-V (Server)
@@ -232,6 +219,19 @@ Format :
 # 🚀 Vérifier génération
 
 # 🚀 Activer Secure Boot (Gen2 uniquement)
+
+## Limitations techniques
+
+1. **WMI Namespace** : Utilise `root\virtualization\v2` (Hyper-V Server 2012+). Les versions antérieures utilisaient `root\virtualization`.
+
+2. **Chiffrement VHD** : La détection de BitLocker sur VHD nécessite le montage du disque. Cette version effectue une vérification de base via VirtDisk API.
+
+3. **Shielded VMs** : Les VMs blindées (Shielded) ont des restrictions d'accès. Certaines propriétés peuvent être inaccessibles.
+
+4. **Performance** : L'énumération peut être lente sur des hôtes avec de nombreuses VMs (> 50) et beaucoup de snapshots.
+
+5. **Snapshots complexes** : L'outil compte les snapshots mais ne trace pas les chaînes parent-enfant complexes.
+
 
 ## 🔧 Dépannage
 
@@ -340,6 +340,14 @@ Outil distribué à des fins éducatives et de recherche. Usage commercial soumi
 **Développé avec expertise par Ayi NEDJIMI Consultants**
 *Virtualisation sécurisée et infrastructure Hyper-V*
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 ---
 
