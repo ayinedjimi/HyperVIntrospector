@@ -4,6 +4,12 @@
 **Développé par**: Ayi NEDJIMI Consultants
 **Version**: 1.0
 
+# 🚀 Vérifier installation Hyper-V
+
+# 🚀 Vérifier appartenance au groupe
+
+# 🚀 Ajouter l'utilisateur actuel (nécessite admin)
+
 ## 📋 Description
 
 HyperVIntrospector est un outil d'analyse et d'audit des machines virtuelles Hyper-V. Il énumère toutes les VMs configurées sur l'hôte, vérifie leurs paramètres de sécurité (Secure Boot, vTPM), analyse les chaînes de snapshots, identifie les disques virtuels et leur état de chiffrement.
@@ -30,12 +36,6 @@ HyperVIntrospector est un outil d'analyse et d'audit des machines virtuelles Hyp
 - **Logging détaillé** : Traçabilité dans %TEMP%
 
 
-# 🚀 Vérifier installation Hyper-V
-
-# 🚀 Vérifier appartenance au groupe
-
-# 🚀 Ajouter l'utilisateur actuel (nécessite admin)
-
 ## 📌 Prérequis
 
 - **OS** : Windows 10/11 Pro/Enterprise ou Windows Server 2016+
@@ -45,6 +45,22 @@ HyperVIntrospector est un outil d'analyse et d'audit des machines virtuelles Hyp
   - Membre du groupe "Hyper-V Administrators"
 - **Compilateur** : Visual Studio 2019/2022 avec SDK Windows 10+
 
+
+# 🚀 Activer Hyper-V
+
+# 🚀 Redémarrer
+
+# 🚀 Créer une VM Gen2
+
+# 🚀 Activer Secure Boot
+
+# 🚀 Ajouter vTPM
+
+# 🚀 Vérifier
+
+# 🚀 Créer plusieurs snapshots
+
+# 🚀 Vérifier
 
 ## Compilation
 
@@ -63,22 +79,6 @@ Le script compile avec :
 - `/D _WIN32_DCOM` : Support COM/WMI
 - Libs : `wbemuuid.lib`, `virtdisk.lib`, `ole32.lib`, `oleaut32.lib`, `comctl32.lib`
 
-
-# 🚀 Activer Hyper-V
-
-# 🚀 Redémarrer
-
-# 🚀 Créer une VM Gen2
-
-# 🚀 Activer Secure Boot
-
-# 🚀 Ajouter vTPM
-
-# 🚀 Vérifier
-
-# 🚀 Créer plusieurs snapshots
-
-# 🚀 Vérifier
 
 ## 🚀 Utilisation
 
@@ -144,6 +144,22 @@ L'interface affiche une ListView avec les colonnes suivantes :
 | 32768 | Suspendue | VM suspendue |
 
 
+# 🚀 Vérifier installation
+
+# 🚀 Installer Hyper-V (Server)
+
+# 🚀 Ajouter au groupe
+
+# 🚀 Se déconnecter et reconnecter pour appliquer l'appartenance
+
+# 🚀 Vérifier les disques de la VM
+
+# 🚀 Si pass-through, apparaîtra comme "Disque physique"
+
+# 🚀 Vérifier génération
+
+# 🚀 Activer Secure Boot (Gen2 uniquement)
+
 ## Environnement LAB-CONTROLLED
 
 **AVERTISSEMENT** : Cet outil est destiné **uniquement** aux environnements de test, développement et audit interne.
@@ -185,22 +201,6 @@ Get-VMSecurity -VMName "TestVM"
 Get-VMSnapshot -VMName "TestVM"
 ```
 
-
-# 🚀 Vérifier installation
-
-# 🚀 Installer Hyper-V (Server)
-
-# 🚀 Ajouter au groupe
-
-# 🚀 Se déconnecter et reconnecter pour appliquer l'appartenance
-
-# 🚀 Vérifier les disques de la VM
-
-# 🚀 Si pass-through, apparaîtra comme "Disque physique"
-
-# 🚀 Vérifier génération
-
-# 🚀 Activer Secure Boot (Gen2 uniquement)
 
 ## Fichiers de log
 
@@ -340,6 +340,14 @@ Outil distribué à des fins éducatives et de recherche. Usage commercial soumi
 **Développé avec expertise par Ayi NEDJIMI Consultants**
 *Virtualisation sécurisée et infrastructure Hyper-V*
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 - --
 
