@@ -6,9 +6,12 @@
 
 # 🚀 Vérifier installation Hyper-V
 
+
 # 🚀 Vérifier appartenance au groupe
 
+
 # 🚀 Ajouter l'utilisateur actuel (nécessite admin)
+
 
 ## 📋 Description
 
@@ -36,16 +39,6 @@ HyperVIntrospector est un outil d'analyse et d'audit des machines virtuelles Hyp
 - **Logging détaillé** : Traçabilité dans %TEMP%
 
 
-## 📌 Prérequis
-
-- **OS** : Windows 10/11 Pro/Enterprise ou Windows Server 2016+
-- **Rôle Hyper-V** : Hyper-V installé et actif
-- **Privilèges** :
-  - Administrateur
-  - Membre du groupe "Hyper-V Administrators"
-- **Compilateur** : Visual Studio 2019/2022 avec SDK Windows 10+
-
-
 # 🚀 Activer Hyper-V
 
 # 🚀 Redémarrer
@@ -61,6 +54,16 @@ HyperVIntrospector est un outil d'analyse et d'audit des machines virtuelles Hyp
 # 🚀 Créer plusieurs snapshots
 
 # 🚀 Vérifier
+
+## 📌 Prérequis
+
+- **OS** : Windows 10/11 Pro/Enterprise ou Windows Server 2016+
+- **Rôle Hyper-V** : Hyper-V installé et actif
+- **Privilèges** :
+  - Administrateur
+  - Membre du groupe "Hyper-V Administrators"
+- **Compilateur** : Visual Studio 2019/2022 avec SDK Windows 10+
+
 
 ## Compilation
 
@@ -131,19 +134,6 @@ L'interface affiche une ListView avec les colonnes suivantes :
 | `[Non chiffré]` | Disque VHD non chiffré | Activer BitLocker dans la VM ou Shielded VM |
 
 
-## États des VMs
-
-| Code | État | Description |
-|------|------|-------------|
-| 2 | En cours | VM en cours d'exécution |
-| 3 | Arrêtée | VM éteinte |
-| 4 | Sauvegardée | État sauvegardé sur disque |
-| 6 | Sauvegarde | En cours de sauvegarde |
-| 9 | Pause | VM en pause |
-| 10 | Démarrage | VM en cours de démarrage |
-| 32768 | Suspendue | VM suspendue |
-
-
 # 🚀 Vérifier installation
 
 # 🚀 Installer Hyper-V (Server)
@@ -159,6 +149,19 @@ L'interface affiche une ListView avec les colonnes suivantes :
 # 🚀 Vérifier génération
 
 # 🚀 Activer Secure Boot (Gen2 uniquement)
+
+## États des VMs
+
+| Code | État | Description |
+|------|------|-------------|
+| 2 | En cours | VM en cours d'exécution |
+| 3 | Arrêtée | VM éteinte |
+| 4 | Sauvegardée | État sauvegardé sur disque |
+| 6 | Sauvegarde | En cours de sauvegarde |
+| 9 | Pause | VM en pause |
+| 10 | Démarrage | VM en cours de démarrage |
+| 32768 | Suspendue | VM suspendue |
+
 
 ## Environnement LAB-CONTROLLED
 
@@ -340,6 +343,14 @@ Outil distribué à des fins éducatives et de recherche. Usage commercial soumi
 **Développé avec expertise par Ayi NEDJIMI Consultants**
 *Virtualisation sécurisée et infrastructure Hyper-V*
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 - --
 
